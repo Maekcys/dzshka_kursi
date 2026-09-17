@@ -37,6 +37,7 @@ def fibonacci(n):
 
 print(fibonacci(6))
 
+
 # def reverse_string(word):
 #     drow = ''
 #     for letter in word:
